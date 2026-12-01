@@ -1,6 +1,6 @@
 import React from "react";
 import '../../styles/About.css';
-import resume from "../../media/writing/Backus_Resume_2024.pdf";
+import resume from "../../media/writing/Backus_Resume_2026.pdf";
 
 function AboutSection() {
   return (

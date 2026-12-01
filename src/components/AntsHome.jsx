@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import '../styles/AntsHome.css';
-import resume from "../media/writing/Backus_Resume_2024.pdf";
+import resume from "../media/writing/Backus_Resume_2026.pdf";
 
 // Langton's ants: each ant turns right on an empty cell and left on a marked one, flipping it as it leaves.
 // Marked cells fade with a long tail: brightness = (1 + age/HALF)^-POWER, cut to black below CUTOFF.
